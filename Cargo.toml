@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/lua-runtime",
+    "crates/gui",
+    "crates/plugin",
+]
+
+[package]
+name = "elitra-ide"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+elitra-core = { path = "crates/core" }
+elitra-lua = { path = "crates/lua-runtime" }
+elitra-gui = { path = "crates/gui" }
+elitra-plugin = { path = "crates/plugin" }
+eframe = "0.31"

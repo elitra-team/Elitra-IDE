@@ -1,0 +1,15 @@
+[package]
+name = "elitra-gui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+egui = "0.31"
+eframe = "0.31"
+elitra-core = { path = "../core" }
+elitra-lua = { path = "../lua-runtime" }
+elitra-plugin = { path = "../plugin" }
+rfd = "0.15"
+walkdir = "2"
+portable-pty = "0.9"
+crossbeam-channel = "0.5"

@@ -1,0 +1,13 @@
+pub mod editor;
+pub mod explorer;
+pub mod status;
+pub mod tabs;
+pub mod menu;
+pub mod file_tree;
+pub mod find_replace;
+pub mod command_palette;
+pub mod goto_line;
+pub mod quick_open;
+pub mod global_search;
+pub mod settings;
+pub mod terminal;
